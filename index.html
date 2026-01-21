@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blue Aesthetic Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Blue Aesthetic Biodata</h1>
+        <p>Share your personal story in style</p>
+    </header>
+    
+    <section class="biodata-form">
+        <form id="biodataForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            
+            <label for="age">Age:</label>
+            <input type="number" id="age" required>
+            
+            <label for="hobby">Hobby:</label>
+            <input type="text" id="hobby" required>
+            
+            <label for="description">Short Description:</label>
+            <input type="text" id="description" placeholder="Tell us about yourself" onkeyup="logDescriptionLength()">
+            
+            <button type="button" id="submitBtn" onclick="submitBiodata()">Submit Biodata</button>
+        </form>
+    </section>
+    
+    <section class="biodata-preview" id="preview" style="display:none;">
+        <h2>Your Biodata</h2>
+        <div class="card">
+            <h3 id="previewName"></h3>
+            <p><strong>Age:</strong> <span id="previewAge"></span></p>
+            <p><strong>Hobby:</strong> <span id="previewHobby"></span></p>
+            <p><strong>Description:</strong> <span id="previewDescription"></span></p>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
